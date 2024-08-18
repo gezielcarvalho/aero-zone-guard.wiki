@@ -18,8 +18,7 @@ Originally developed as SysAGA, the Aero Zone Guard was designed to accelerate t
 - **Backend:** NestJS with TypeScript
 - **Frontend:** Angular with Tailwind CSS
 - **Database:** PostgreSQL, MongoDB
-- **Geospatial Analysis:**
-- **Document Management:**
+- **Geospatial Analysis:** DotSpatial
 
 ## Installation and Setup
 
