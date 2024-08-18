@@ -1,7 +1,3 @@
-Sure, let's complete the domain classes for the Aero Zone Guard system. Here are the additional domain classes:
-
-### Domain Classes
-
 #### User
 **Attributes:**
 - `id: int` (primary key)
