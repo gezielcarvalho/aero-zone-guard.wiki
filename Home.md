@@ -46,6 +46,10 @@ Originally developed as SysAGA, the Aero Zone Guard was designed to accelerate t
 
 Contributions to the Aero Zone Guard are welcome! Please fork the repository, make your changes, and submit a pull request with your improvements.
 
+## References
+
+https://github.com/DotSpatial/DotSpatial
+
 ## License
 
 This project is licensed under the MIT License.
