@@ -10,7 +10,7 @@
 - `authenticate(username: str, password: str) -> User`: Authenticates a user with the provided username and password.
 - `register(username: str, password: str, email: str, role: str) -> User`: Registers a new user with the specified details.
 
-### Document
+### SubmissionDocument
 **Attributes:**
 - `id: int` (primary key)
 - `user_id: int` (foreign key)
