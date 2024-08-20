@@ -1,4 +1,4 @@
-#### User
+### User
 **Attributes:**
 - `id: int` (primary key)
 - `username: str`
@@ -10,7 +10,7 @@
 - `authenticate(username: str, password: str) -> User`: Authenticates a user with the provided username and password.
 - `register(username: str, password: str, email: str, role: str) -> User`: Registers a new user with the specified details.
 
-#### Document
+### Document
 **Attributes:**
 - `id: int` (primary key)
 - `user_id: int` (foreign key)
@@ -24,7 +24,7 @@
 - `submit_document(user_id: int, title: str, description: str) -> Document`: Submits a new document for review.
 - `update_status(document_id: int, status: str) -> Document`: Updates the status of a document.
 
-#### Notification
+### Notification
 **Attributes:**
 - `id: int` (primary key)
 - `user_id: int` (foreign key)
@@ -36,7 +36,7 @@
 - `send_notification(user_id: int, message: str) -> Notification`: Sends a notification to a user.
 - `mark_as_read(notification_id: int) -> Notification`: Marks a notification as read.
 
-#### GeoAnalysis
+### GeoAnalysis
 **Attributes:**
 - `id: int` (primary key)
 - `document_id: int` (foreign key)
@@ -49,7 +49,7 @@
 - `perform_analysis(document_id: int, coordinates: str, elevation: float) -> GeoAnalysis`: Performs geospatial analysis on the provided coordinates and elevation data.
 - `get_analysis_result(document_id: int) -> GeoAnalysis`: Retrieves the analysis result for a document.
 
-#### Decision
+### Decision
 **Attributes:**
 - `id: int` (primary key)
 - `document_id: int` (foreign key)
@@ -61,7 +61,7 @@
 - `issue_decision(document_id: int, decision: str, reason: str) -> Decision`: Issues a final decision for a document.
 - `get_decision(document_id: int) -> Decision`: Retrieves the final decision for a document.
 
-#### Feedback
+### Feedback
 **Attributes:**
 - `id: int` (primary key)
 - `user_id: int` (foreign key)
